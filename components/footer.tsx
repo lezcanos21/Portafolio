@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container mx-auto max-w-6xl">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
-            © {currentYear} Camilo Seguro. Todos los derechos reservados.
+            © {currentYear} Sofia Lezcano. Todos los derechos reservados.
           </p>
           
           <p className="text-muted-foreground text-sm flex items-center gap-1">
